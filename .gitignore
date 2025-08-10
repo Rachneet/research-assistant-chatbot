@@ -9,3 +9,4 @@ src/agent/agent_framework.py
 
 # cache
 __pycache__/
+.idea
