@@ -1,0 +1,353 @@
+[
+    {
+        "company_id": "apple_inc",
+        "name": "Apple",
+        "industry": "Consumer Electronics",
+        "founded": "1976",
+        "headquarters": "Cupertino, California",
+        "ceo": "Tim Cook",
+        "revenue": "$365.8B (2023)",
+        "employees": "163,000",
+        "stock_symbol": "AAPL",
+        "key_products": [
+            "iPhone",
+            "Mac",
+            "iPad",
+            "Apple Watch",
+            "HomePod"
+        ],
+        "internal_projects": [
+            "Apple Car",
+            "Project Titan",
+            "Apple TV+",
+            "iCloud"
+        ],
+        "risk_level": "low",
+        "risk_factors": [
+            "Regulatory changes",
+            "Technological obsolescence"
+        ],
+        "market_cap": "$2.7T",
+        "recent_developments": [
+            "Release of M3 Pro chip",
+            "iPhone 15 rumors",
+            "Increased focus on privacy"
+        ]
+    },
+    {
+        "company_id": "amazon_com",
+        "name": "Amazon.com Inc.",
+        "industry": "E-commerce",
+        "founded": "1994",
+        "headquarters": "Seattle, Washington",
+        "ceo": "Andy Jassy",
+        "revenue": "$469.8B (2023)",
+        "employees": "1.65 million",
+        "stock_symbol": "AMZN",
+        "key_products": [
+            "Amazon Prime",
+            "Amazon Web Services",
+            "Alexa",
+            "Kindle"
+        ],
+        "internal_projects": [
+            "Amazon Go",
+            "Amazon Fresh",
+            "Pantry",
+            "Whole Foods Market"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Intense competition",
+            "Regulatory scrutiny",
+            "Data privacy concerns"
+        ],
+        "market_cap": "$1.8T",
+        "recent_developments": [
+            "Acquisition of iRobot",
+            "Expansion of Prime benefits",
+            "Plans for a new headquarters"
+        ]
+    },
+    {
+        "company_id": "microsoft_corp",
+        "name": "Microsoft Corporation",
+        "industry": "Software",
+        "founded": "1975",
+        "headquarters": "Redmond, Washington",
+        "ceo": "Satya Nadella",
+        "revenue": "$203.9B (2023)",
+        "employees": "167,000",
+        "stock_symbol": "MSFT",
+        "key_products": [
+            "Windows Operating System",
+            "Office Suite",
+            "Azure",
+            "Surface Devices"
+        ],
+        "internal_projects": [
+            "AI and Machine Learning",
+            "Project Silica",
+            "Mixed Reality",
+            "LinkedIn"
+        ],
+        "risk_level": "low",
+        "risk_factors": [
+            "Cybersecurity threats",
+            "Regulatory changes",
+            "Technological advancements"
+        ],
+        "market_cap": "$2.4T",
+        "recent_developments": [
+            "Acquisition of ZeniMax",
+            "Launch of Surface Duo 2",
+            "Partnership with Yusuf / Cat Stevens"
+        ]
+    },
+    {
+        "company_id": "google_llc",
+        "name": "Google LLC",
+        "industry": "Software/Internet",
+        "founded": "1998",
+        "headquarters": "Mountain View, California",
+        "ceo": "Sundar Pichai",
+        "revenue": "$206.1B (2023)",
+        "employees": "149,400",
+        "stock_symbol": "GOOGL",
+        "key_products": [
+            "Google Search",
+            "Android Operating System",
+            "YouTube",
+            "Gmail"
+        ],
+        "internal_projects": [
+            "Waymo",
+            "Project Dragonfly",
+            "Google Brain",
+            "Google Arts & Culture"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Privacy concerns",
+            "Antitrust issues",
+            "Data security risks"
+        ],
+        "market_cap": "$1T",
+        "recent_developments": [
+            "Waymo expansion to Austin",
+            "Launch of Google Pixel 7 Series",
+            "Strengthening partnership with Apple"
+        ]
+    },
+    {
+        "company_id": " facebook_meta_platforms_inc",
+        "name": "Facebook / Meta Platforms Inc.",
+        "industry": "Social Media",
+        "founded": "2004",
+        "headquarters": "Menlo Park, California",
+        "ceo": "Mark Zuckerberg",
+        "revenue": "$117.9B (2023)",
+        "employees": "81,300",
+        "stock_symbol": "FB",
+        "key_products": [
+            "Facebook",
+            "Instagram",
+            "WhatsApp",
+            "Oculus"
+        ],
+        "internal_projects": [
+            "Reality Labs",
+            "Metaverse",
+            "Facebook News",
+            "Facebook Pay"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Data privacy issues",
+            "Antitrust concerns",
+            "Platform dependency risk"
+        ],
+        "market_cap": "$581B",
+        "recent_developments": [
+            "Renaming to Meta Platforms Inc.",
+            "Launch of Developer Circles",
+            "Acquisition of Kustomer"
+        ]
+    },
+    {
+        "company_id": "alibaba_group",
+        "name": "Alibaba Group",
+        "industry": "E-commerce/Internet",
+        "founded": "1999",
+        "headquarters": "Hangzhou, China",
+        "ceo": "Daniel Zhang",
+        "revenue": "$264.3B (2023)",
+        "employees": "140,000+",
+        "stock_symbol": "BABA",
+        "key_products": [
+            "Taobao",
+            "Tmall",
+            "AliExpress",
+            "Ant Financial"
+        ],
+        "internal_projects": [
+            "Alibaba Cloud",
+            "Cainiao Network",
+            "Alibaba DAMO Academy",
+            "Alicloud Music"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Regulatory changes",
+            "E-commerce competition",
+            "Data security risks"
+        ],
+        "market_cap": "$553B",
+        "recent_developments": [
+            "Strategic partnership with Nikola",
+            "Investment in Ripple's XRP",
+            "Expansion of Alibaba Cloud services"
+        ]
+    },
+    {
+        "company_id": "tencent_holdings_limited",
+        "name": "Tencent Holdings Limited",
+        "industry": "Software/Internet",
+        "founded": "1998",
+        "headquarters": "Shenzhen, China",
+        "ceo": "Ma Huateng",
+        "revenue": "$104.5B (2023)",
+        "employees": "87,848",
+        "stock_symbol": "TCEHY",
+        "key_products": [
+            "WeChat",
+            "QQ",
+            "Games (Honor of Kings, PUBG Mobile)",
+            "Weixin"
+        ],
+        "internal_projects": [
+            "Tencent Video",
+            "Tencent Music Entertainment",
+            "Tencent Cloud",
+            "Riot Games"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Regulatory changes",
+            "Gaming market competition",
+            "Cybersecurity threats"
+        ],
+        "market_cap": "$624B",
+        "recent_developments": [
+            "Expansion of WeChat Pay in Europe",
+            "Acquisition of Epic Games",
+            "Developing HTC Vive XR ecosystem"
+        ]
+    },
+    {
+        "company_id": "samsung_electronics",
+        "name": "Samsung Electronics",
+        "industry": "Electronics",
+        "founded": "1969",
+        "headquarters": "Suwon, South Korea",
+        "ceo": "Kim Jae-yong",
+        "revenue": "$279B (2023)",
+        "employees": "319,600",
+        "stock_symbol": "not_listed",
+        "key_products": [
+            "Galaxy S23",
+            "Galaxy Note23",
+            "Galaxy A Series",
+            "QLED TV",
+            "Galaxy Tab"
+        ],
+        "internal_projects": [
+            "Samsung Galaxy Fold",
+            "Samsung Neon",
+            "Augmented Reality (AR)",
+            "Samsung Foundry"
+        ],
+        "risk_level": "medium",
+        "risk_factors": [
+            "Regulatory changes",
+            "Smartphone market saturation",
+            "Memory prices"
+        ],
+        "market_cap": "$385B",
+        "recent_developments": [
+            "Launched Galaxy S23 Ultra",
+            "Partnership with NASA",
+            "Investment in autonomous vehicle technology"
+        ]
+    },
+    {
+        "company_id": "sberbank",
+        "name": "Sberbank",
+        "industry": "Banking/Finance",
+        "founded": "1990",
+        "headquarters": "Moscow, Russia",
+        "ceo": "Herman Gref",
+        "revenue": "$26.2B (2022)",
+        "employees": "275,403",
+        "stock_symbol": "not_listed",
+        "key_products": [
+            "Sberbank Online",
+            "Sberbank Mobile",
+            "Sberbank Cards",
+            "Sberbank for Business"
+        ],
+        "internal_projects": [
+            "Sberbank AI School",
+            "Sberbank Data Cloud",
+            "Sberbank Invest",
+            "Sberbank Venture Fund"
+        ],
+        "risk_level": "high",
+        "risk_factors": [
+            "Global economic volatility",
+            "Geopolitical risks",
+            "Cybersecurity threats"
+        ],
+        "market_cap": "$33B",
+        "recent_developments": [
+            "Acquisition of MSB system",
+            "Expansion of Sberbank's digital ecosystem",
+            "Renewables investment in Ukraine"
+        ]
+    },
+    {
+        "company_id": "jpmorgan_chase_&_co",
+        "name": "JPMorgan Chase & Co.",
+        "industry": "Banking/Finance",
+        "founded": "1799",
+        "headquarters": "New York, United States",
+        "ceo": "Jamie Dimon",
+        "revenue": "$149.2B (2023)",
+        "employees": "311,500",
+        "stock_symbol": "JPM",
+        "key_products": [
+            "JPMorgan Chase Mobile",
+            "Chequing accounts",
+            "Savings accounts",
+            "Credit Cards"
+        ],
+        "internal_projects": [
+            "JPMorgan Chase AI for challenges",
+            "JPMorgan Chase Digital Assets",
+            "JPMorgan Chase UBS Deutsche Bank merger",
+            "JPMorgan Chase Investment Banking"
+        ],
+        "risk_level": "low",
+        "risk_factors": [
+            "Regulatory changes",
+            "Global economic conditions",
+            "Technological advancements"
+        ],
+        "market_cap": "$436B",
+        "recent_developments": [
+            "Merger with UBS and Deutsche Bank rumors",
+            "Expansion of JPMorgan Chase's digital presence",
+            "Financing of Tesla gigafactory"
+        ]
+    }
+]

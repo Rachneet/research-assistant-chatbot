@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# dependencies
+mongod.lock
+
+# in-progress
+src/agent/agent_framework.py
+
+# cache
+__pycache__/
